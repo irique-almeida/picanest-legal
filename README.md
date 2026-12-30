@@ -1,6 +1,6 @@
-# Pica — legal pages (public)
+# Pica Nest — legal pages (public)
 
-Static **Privacy Policy**, **Terms of Service** and **account deletion** pages for [Pica](https://github.com/irique-almeida/pica-nest) (App Store / Google Play).
+Static **Privacy Policy**, **Terms of Service** and **account deletion** pages for [Pica Nest](https://github.com/irique-almeida/pica-nest) (App Store / Google Play).
 
 **Source of truth for wording:** `pica-nest` → `npm run build:legal` → copy `website/` here and push.
 
